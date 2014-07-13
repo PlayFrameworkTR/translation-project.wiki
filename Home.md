@@ -11,6 +11,8 @@
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
 * expression block: `ifade bloğu`.
+* implicit: `örtük`.
+* implicitly: `örtük biçimde`.
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.

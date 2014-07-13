@@ -1,5 +1,9 @@
 ## Çeviri Yönergeleri
 
+Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan önce sayfanın İngilizce hali `commit` edilmeli, bu işlemden sonra çeviriye başlanmalıdır.
+
+[Örnek](https://github.com/PlayFrameworkTR/translation-project/commit/e6c4624b8ec422775df033f2c92eb294d9e6b7b4)
+
 ### Özel İsimler
 
 Özel isimler çevrilmeden olduğu gibi bırakılmalıdır. Özel isimlere örnek olarak sınıf ve fonksiyon gibi kod yapılarının isimleri ile kütüphane adları verilebilir.

@@ -6,6 +6,11 @@
 
 `Actions, Controllers ve Results` cümlesi çevirilirken Action, Controller ve Result Play içinde özel yapılar olduklarından çevrilmeden bırakılmalıdırlar. Buna göre çeviri şu şekilde olmalıdır: `Action'lar, Controller'lar ve Result'lar`. 
 
+### Terimlerin Çevirileri
+
+* request: `istek`.
+* response: `yanıt`.
+
 ### Noktalama İşaretleri
 
 * Cümle sonundaki `.` işaretinden sonra, bir sonraki cümleye başlamadan önce bir boşluk karakteri bırakılmalı.

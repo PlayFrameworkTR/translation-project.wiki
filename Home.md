@@ -14,6 +14,7 @@
 * expression block: `ifade bloğu`.
 * implicit: `örtük`.
 * implicitly: `örtük biçimde`.
+* manual: `kılavuz`.
 * parameter: `parametre`.
 * request: `istek`.
 * response: `yanıt`.

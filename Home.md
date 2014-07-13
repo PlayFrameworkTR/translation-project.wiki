@@ -13,6 +13,7 @@
 * response body: `yanıt gövdesi`.
 * companion object: `eş nesne`.
 * expression block: `ifade bloğu`.
+* builder: `yapıcı`.
 
 ### Noktalama İşaretleri
 

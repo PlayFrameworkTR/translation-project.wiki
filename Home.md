@@ -1,5 +1,11 @@
 ## Çeviri Yönergeleri
 
+### Özel İsimler
+
+Özel isimler çevrilmeden olduğu gibi bırakılmalıdır. Özel isimlere örnek olarak sınıf ve fonksiyon gibi kod yapılarının isimleri ile kütüphane adları verilebilir.
+
+`Actions, Controllers ve Results` cümlesi çevirilirken Action, Controller ve Result Play içinde özel yapılar olduklarından çevrilmeden bırakılmalıdırlar. Buna göre çeviri şu şekilde olmalıdır: `Action'lar, Controller'lar ve Result'lar`. 
+
 ### Noktalama İşaretleri
 
 * Cümle sonundaki `.` işaretinden sonra, bir sonraki cümleye başlamadan önce bir boşluk karakteri bırakılmalı.

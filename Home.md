@@ -6,6 +6,8 @@
 
 `Actions, Controllers ve Results` cümlesi çevirilirken Action, Controller ve Result Play içinde özel yapılar olduklarından çevrilmeden bırakılmalıdırlar. Buna göre çeviri şu şekilde olmalıdır: `Action'lar, Controller'lar ve Result'lar`. 
 
+* Tartışma: Bir tasarım deseni olan `Singleton` özel isim midir?
+
 ### Terimlerin Çevirileri
 
 * any content: `herhangi içerik`.

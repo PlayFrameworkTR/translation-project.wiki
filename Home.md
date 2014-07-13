@@ -9,6 +9,7 @@
 ### Terimlerin Çevirileri
 
 * argument: `argüman`.
+* body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
 * expression block: `ifade bloğu`.

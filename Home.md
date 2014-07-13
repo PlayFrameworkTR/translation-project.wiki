@@ -20,6 +20,7 @@
 * implicitly: `örtük biçimde`.
 * manual: `kılavuz`.
 * parameter: `parametre`.
+* redirect: `yönlendirme`.
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.

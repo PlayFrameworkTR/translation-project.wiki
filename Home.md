@@ -8,6 +8,7 @@
 
 ### Terimlerin Çevirileri
 
+* any content: `herhangi içerik`.
 * argument: `argüman`.
 * body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.

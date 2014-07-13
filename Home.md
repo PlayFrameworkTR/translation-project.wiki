@@ -24,6 +24,7 @@
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
+* type: `tür`.
 
 ### Noktalama İşaretleri
 

@@ -10,6 +10,7 @@
 
 * request: `istek`.
 * response: `yanıt`.
+* companion object: `eş nesne`.
 
 ### Noktalama İşaretleri
 

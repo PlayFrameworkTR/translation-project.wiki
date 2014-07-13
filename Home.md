@@ -19,6 +19,7 @@
 * implicit: `örtük`.
 * implicitly: `örtük biçimde`.
 * manual: `kılavuz`.
+* method: `metot`.
 * parameter: `parametre`.
 * redirect: `yönlendirme`.
 * request: `istek`.

@@ -8,12 +8,12 @@
 
 ### Terimlerin Çevirileri
 
+* builder: `yapıcı`.
+* companion object: `eş nesne`.
+* expression block: `ifade bloğu`.
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
-* companion object: `eş nesne`.
-* expression block: `ifade bloğu`.
-* builder: `yapıcı`.
 
 ### Noktalama İşaretleri
 

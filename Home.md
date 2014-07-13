@@ -12,6 +12,7 @@
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
 * companion object: `eş nesne`.
+* expression block: `ifade bloğu`.
 
 ### Noktalama İşaretleri
 

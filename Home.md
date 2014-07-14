@@ -32,6 +32,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
+* stand-alone: `bağımsız`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.
 * syntax: `sözdizim`.

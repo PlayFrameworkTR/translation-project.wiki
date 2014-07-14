@@ -34,6 +34,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * response body: `yanıt gövdesi`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.
+* syntax: `sözdizim`.
 * type: `tür`.
 
 ### Noktalama İşaretleri

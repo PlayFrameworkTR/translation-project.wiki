@@ -29,6 +29,8 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
+* stateful: `durumlu`.
+* stateless: `durumsuz`.
 * type: `tür`.
 
 ### Noktalama İşaretleri

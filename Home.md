@@ -26,6 +26,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * implicitly: `örtük biçimde`.
 * manual: `kılavuz`.
 * method: `metot`.
+* migration guide: `göç rehberi`.
 * parameter: `parametre`.
 * redirect: `yönlendirme`.
 * request: `istek`.

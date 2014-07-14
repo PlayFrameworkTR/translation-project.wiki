@@ -20,6 +20,8 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
 * expression block: `ifade bloğu`.
+* getting started: `başlarken`.
+* highly-scalable: `yüksek ölçeklenebilir`.
 * implicit: `örtük`.
 * implicitly: `örtük biçimde`.
 * manual: `kılavuz`.

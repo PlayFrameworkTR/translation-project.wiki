@@ -19,6 +19,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
+* explicit: `belirtik`.
 * expression block: `ifade bloğu`.
 * getting started: `başlarken`.
 * highly-scalable: `yüksek ölçeklenebilir`.
@@ -28,6 +29,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * method: `metot`.
 * migration guide: `göç rehberi`.
 * parameter: `parametre`.
+* parse: `ayrıştırmak`.
 * redirect: `yönlendirme`.
 * request: `istek`.
 * response: `yanıt`.
@@ -37,8 +39,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * stateless: `durumsuz`.
 * syntax: `sözdizim`.
 * type: `tür`.
-* parse: `ayrıştırmak`.
-* explicit: `belirtik`.
+
 
 ### Noktalama İşaretleri
 

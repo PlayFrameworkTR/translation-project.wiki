@@ -19,6 +19,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
+* composition: `birleştirme`.
 * data stream: `veri akımı`.
 * explicit: `belirtik`.
 * expression block: `ifade bloğu`.

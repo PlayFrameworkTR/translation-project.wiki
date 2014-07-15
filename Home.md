@@ -38,6 +38,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * syntax: `sözdizim`.
 * type: `tür`.
 * parse: `ayrıştırmak`.
+* explicit: `belirtik`.
 
 ### Noktalama İşaretleri
 

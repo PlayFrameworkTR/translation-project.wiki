@@ -19,6 +19,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
+* data stream: `veri akımı`.
 * explicit: `belirtik`.
 * expression block: `ifade bloğu`.
 * getting started: `başlarken`.
@@ -37,6 +38,8 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * stand-alone: `bağımsız`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.
+* stream: `akım`.
+* stream processing: `akım işleme`.
 * syntax: `sözdizim`.
 * type: `tür`.
 

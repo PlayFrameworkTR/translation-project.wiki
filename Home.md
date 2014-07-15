@@ -37,6 +37,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * stateless: `durumsuz`.
 * syntax: `sözdizim`.
 * type: `tür`.
+* parse: `ayrıştırmak`.
 
 ### Noktalama İşaretleri
 

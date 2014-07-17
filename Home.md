@@ -34,7 +34,9 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
-* reverse route: `ters rota`.
+* reverse routing: `tersine yol atama`.
+* route: `yol`.
+* routing: `yol atama`.
 * stand-alone: `bağımsız`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.

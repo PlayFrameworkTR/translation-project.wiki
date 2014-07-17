@@ -18,6 +18,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * builder: `yapıcı`.
 * companion object: `eş nesne`.
 * composition: `birleştirme`.
+* content negotiation: `içerik müzakeresi`.
 * data stream: `veri akımı`.
 * explicit: `belirtik`.
 * expression block: `ifade bloğu`.

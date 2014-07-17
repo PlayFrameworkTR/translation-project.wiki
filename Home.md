@@ -6,11 +6,9 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 
 ### Özel İsimler
 
-Özel isimler çevrilmeden olduğu gibi bırakılmalıdır. Özel isimlere örnek olarak sınıf ve fonksiyon gibi kod yapılarının isimleri ile kütüphane adları verilebilir.
+Özel isimler çevrilmeden olduğu gibi bırakılmalıdır. Özel isimlere örnek olarak sınıf ve fonksiyon gibi kod yapılarının isimleri ile kütüphane ve tasarım deseni(design pattern) adları verilebilir.
 
 `Actions, Controllers ve Results` cümlesi çevirilirken Action, Controller ve Result Play içinde özel yapılar olduklarından çevrilmeden bırakılmalıdırlar. Buna göre çeviri şu şekilde olmalıdır: `Action'lar, Controller'lar ve Result'lar`. 
-
-* Tartışma: Bir tasarım deseni olan `Singleton` özel isim midir?
 
 ### Terimlerin Çevirileri
 
@@ -36,6 +34,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
+* reverse route: `ters rota`.
 * stand-alone: `bağımsız`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.

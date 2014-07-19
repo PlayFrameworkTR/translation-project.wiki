@@ -12,6 +12,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 
 ### Terimlerin Çevirileri
 
+* action generator: `action üretici`.
 * any content: `herhangi içerik`.
 * argument: `argüman`.
 * body parser: `gövde ayrıştırıcı`.

@@ -38,9 +38,9 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * request: `istek`.
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
-* reverse routing: `tersine yol atama`.
-* route: `yol`.
-* routing: `yol atama`.
+* reverse routing: `tersine yönlendirme`.
+* route: `yönlendirme`.
+* routing: `yönlendirme`.
 * script: `betik`.
 * shell: `kabuk`.
 * stand-alone: `bağımsız`.

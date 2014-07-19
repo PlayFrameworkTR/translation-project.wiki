@@ -31,6 +31,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * manual: `kılavuz`.
 * method: `metot`.
 * migration guide: `göç rehberi`.
+* path: `yol`.
 * parameter: `parametre`.
 * parse: `ayrıştırmak`.
 * prerequisite: `ön koşul`.

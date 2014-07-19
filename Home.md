@@ -40,6 +40,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * reverse routing: `tersine yol atama`.
 * route: `yol`.
 * routing: `yol atama`.
+* script: `betik`.
 * stand-alone: `bağımsız`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.

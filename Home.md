@@ -41,6 +41,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * route: `yol`.
 * routing: `yol atama`.
 * script: `betik`.
+* shell: `kabuk`.
 * stand-alone: `bağımsız`.
 * stateful: `durumlu`.
 * stateless: `durumsuz`.

@@ -16,6 +16,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * argument: `argüman`.
 * body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.
+* built-in: `yerleşik`.
 * companion object: `eş nesne`.
 * composition: `birleştirme`.
 * content negotiation: `içerik müzakeresi`.

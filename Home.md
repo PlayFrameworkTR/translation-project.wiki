@@ -31,6 +31,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * migration guide: `göç rehberi`.
 * parameter: `parametre`.
 * parse: `ayrıştırmak`.
+* prerequisite: `ön koşul`.
 * redirect: `yönlendirme`.
 * request: `istek`.
 * response: `yanıt`.

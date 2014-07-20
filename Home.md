@@ -2,7 +2,7 @@
 
 Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan önce sayfanın İngilizce hali `commit` edilmeli, bu işlemden sonra çeviriye başlanmalıdır. [Örnek](https://github.com/PlayFrameworkTR/translation-project/commit/e6c4624b8ec422775df033f2c92eb294d9e6b7b4)
 
-Commit mesajları Play çekirdek geliştiricilerin de okuyabilmesi için İngilizce olmalıdır.
+**Commit mesajları Play çekirdek geliştiricilerin de okuyabilmesi için İngilizce olmalıdır.**
 
 ### Özel İsimler
 

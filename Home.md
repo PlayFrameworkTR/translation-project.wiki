@@ -12,6 +12,8 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 
 ### Terimlerin Çevirileri
 
+**Wiki’deki mevcut terim çevirileri hakkında itirazlar için issue açılması gerekiyor. Çünkü bu çeviriler dokümantasyon içinde halihazırda kullanılmaktalar. Çeviri değişince dokümantasyonun da değişmesi gerekiyor.**
+
 * action generator: `action üretici`.
 * any content: `herhangi içerik`.
 * argument: `argüman`.

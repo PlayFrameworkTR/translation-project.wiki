@@ -19,7 +19,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * builder: `yapıcı`.
 * built-in: `yerleşik`.
 * companion object: `eş nesne`.
-* composition: `birleştirme`.
+* composition: `kompozisyon`.
 * content negotiation: `içerik müzakeresi`.
 * data stream: `veri akımı`.
 * explicit: `belirtik`.
@@ -40,7 +40,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * response: `yanıt`.
 * response body: `yanıt gövdesi`.
 * reverse routing: `tersine yönlendirme`.
-* route: `yönlendirme`.
+* route: `rota`.
 * routing: `yönlendirme`.
 * script: `betik`.
 * shell: `kabuk`.

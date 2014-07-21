@@ -37,6 +37,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * parameter: `parametre`.
 * parse: `ayrıştırmak`.
 * prerequisite: `ön koşul`.
+* recursive: `özyinelemeli`.
 * redirect: `yönlendirme`.
 * request: `istek`.
 * response: `yanıt`.

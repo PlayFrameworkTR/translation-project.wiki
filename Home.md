@@ -17,6 +17,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * action generator: `action üretici`.
 * any content: `herhangi içerik`.
 * argument: `argüman`.
+* blocking: `tıkanmalı`.
 * body parser: `gövde ayrıştırıcı`.
 * builder: `yapıcı`.
 * built-in: `yerleşik`.
@@ -33,6 +34,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * manual: `kılavuz`.
 * method: `metot`.
 * migration guide: `göç rehberi`.
+* non-blocking: `tıkanmasız`.
 * path: `yol`.
 * parameter: `parametre`.
 * parse: `ayrıştırmak`.

@@ -23,6 +23,7 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 * built-in: `yerleşik`.
 * companion object: `eş nesne`.
 * composition: `birleştirme`.
+* configuration: `yapılandırma`.
 * content negotiation: `içerik müzakeresi`.
 * data stream: `veri akımı`.
 * explicit: `belirtik`.

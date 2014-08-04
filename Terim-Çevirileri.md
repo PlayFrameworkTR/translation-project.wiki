@@ -26,6 +26,7 @@
 * path: `yol`.
 * parameter: `parametre`.
 * parse: `ayrıştırmak`.
+* partial function: `kısmi fonksiyon`.
 * prerequisite: `ön koşul`.
 * recursive: `özyinelemeli`.
 * redirect: `yönlendirme`.

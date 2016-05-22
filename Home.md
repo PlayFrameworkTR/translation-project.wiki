@@ -26,6 +26,4 @@ Gözden geçirme işleminin daha kolay olabilmesi adına, çevirmeye başlamadan
 
 ### Sık yapılan yazım hataları
 
-Çekincede kalınan durumlarda yazım kontrolü için http://sozluk.io kullanılabilir.
-
 * `dökümantasyon` yazımı yanlıştır. Doğrusu `ö` harfi kullanmadan `dokümantasyon` şeklindedir.
